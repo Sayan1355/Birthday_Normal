@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Just Something Small 🙂</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+        <div class="float-item">🎈</div>
+        <div class="float-item">✨</div>
+        <div class="float-item">🌸</div>
+    </div>
+
+    <audio id="bgMusic" loop autoplay>
+        <source src="Ve Kamleya-(Mr-Jat.in).mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Landing -->
+    <section class="section active" id="landing">
+        <div class="content-wrapper">
+            <h1 class="fade-in">Hey 🙂</h1>
+            <p class="subtitle fade-in-delay">
+                So… this is slightly late 😅
+            </p>
+            <p class="message fade-in-delay-2">
+                But I still wanted to wish you properly
+            </p>
+            <button class="primary-btn fade-in-delay-3" onclick="nextSection()">
+                Okay, go on →
+            </button>
+        </div>
+    </section>
+
+    <!-- Section 1 -->
+    <section class="section" id="section1">
+        <div class="content-wrapper">
+            <h2 class="section-title">First of all 🎂</h2>
+            <div class="text-block">
+                <p class="quote">Happy (belated) Birthday!</p>
+                <p class="quote">Yes, I know… timing could've been better.</p>
+                <p class="quote highlight">But the intention? Still genuine.</p>
+            </div>
+            <button class="primary-btn" onclick="nextSection()">Next</button>
+        </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="section" id="section2">
+        <div class="content-wrapper">
+            <h2 class="section-title">Something Honest</h2>
+            <div class="text-block">
+                <p class="message-text">
+                    Some people have this effortless way
+                </p>
+                <p class="message-text">
+                    of making conversations lighter
+                </p>
+                <p class="message-text spacer">
+                    and moments a little nicer.
+                </p>
+                <p class="message-text highlight">
+                    You kind of do that.
+                </p>
+            </div>
+            <button class="primary-btn" onclick="nextSection()">Continue</button>
+        </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="section" id="section3">
+        <div class="content-wrapper">
+            <h2 class="section-title">No Big Speech 😄</h2>
+            <div class="text-block">
+                <p class="message-text">
+                    This isn't a dramatic confession,
+                </p>
+                <p class="message-text">
+                    or anything heavy, I promise.
+                </p>
+                <p class="message-text spacer">
+                    Just a small reminder that
+                </p>
+                <p class="message-text highlight">
+                    you're genuinely nice to know.
+                </p>
+            </div>
+            <button class="primary-btn" onclick="nextSection()">Almost done</button>
+        </div>
+    </section>
+
+    <!-- Section 4: Cake Cutting -->
+    <section class="section fullpage-cake" id="section4">
+        <!-- Flower Rain Container -->
+        <div class="flower-rain" id="flowerRain"></div>
+        
+        <div class="cake-fullpage-wrapper">
+            <h2 class="section-title cake-title">Make a Wish 🎂</h2>
+            
+            <!-- Animated Cake -->
+            <div class="cake-container" id="cakeContainer">
+                <div class="cake" id="cake">
+                    <div class="candle">
+                        <div class="flame"></div>
+                    </div>
+                    <div class="cake-layer layer-top">
+                        <div class="frosting-drip drip1"></div>
+                        <div class="frosting-drip drip2"></div>
+                        <div class="frosting-drip drip3"></div>
+                    </div>
+                    <div class="cake-layer layer-middle">
+                        <div class="frosting-drip drip1"></div>
+                        <div class="frosting-drip drip2"></div>
+                    </div>
+                    <div class="cake-layer layer-bottom"></div>
+                    <div class="cake-decoration">
+                        <span class="deco-item">🌸</span>
+                        <span class="deco-item">💐</span>
+                        <span class="deco-item">🌺</span>
+                        <span class="deco-item">🌼</span>
+                        <span class="deco-item">🌸</span>
+                    </div>
+                    <div class="sparkles">
+                        <span class="sparkle">✨</span>
+                        <span class="sparkle">✨</span>
+                        <span class="sparkle">✨</span>
+                        <span class="sparkle">✨</span>
+                    </div>
+                </div>
+                <div class="knife" id="knife"></div>
+                <div class="cake-slice" id="slice1"></div>
+                <div class="cake-slice" id="slice2"></div>
+            </div>
+            
+            <div class="celebration-text" id="celebrationText">
+                <p class="celebrate-message">✨ Happy Birthday! ✨</p>
+            </div>
+            
+            <div class="cake-buttons">
+                <button class="cut-btn" id="cutBtn" onclick="cutCake()">🎂 Cut the Cake</button>
+                <button class="primary-btn continue-btn" id="continueBtn" onclick="nextSection()" style="display: none;">Continue</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Message -->
+    <section class="section" id="section5">
+        <div class="content-wrapper">
+            <h2 class="section-title">That's It 🙂</h2>
+            <div class="text-block">
+                <p class="message-text">
+                    I just wanted to do something thoughtful,
+                </p>
+                <p class="message-text">
+                    even if it arrived a little late.
+                </p>
+                <p class="message-text spacer">
+                    Hope this made you smile —
+                </p>
+                <p class="final-message">
+                    and I hope this year is kind to you ✨
+                </p>
+            </div>
+            <button class="secondary-btn" onclick="restart()">Start again</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
